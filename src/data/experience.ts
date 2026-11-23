@@ -32,10 +32,12 @@ export const experience: Job[] = [
     start: "2026-10",
     bullets: {
       pt: [
-        "Desenvolvo funcionalidades de ponta a ponta em uma aplicação web de saúde, com NestJS/TypeScript e React.",
+        "Atuo na manutenção e evolução de uma plataforma de saúde em produção, desenvolvendo funcionalidades de ponta a ponta com NestJS/TypeScript e React.",
+        "Trabalho com sistemas legados, integrando frontend, APIs e PostgreSQL, com foco na estabilidade e confiabilidade da aplicação.",
       ],
       en: [
-        "Build end-to-end features for a healthcare web application with NestJS/TypeScript and React.",
+        "Maintain and evolve a healthcare platform in production, building end-to-end features with NestJS/TypeScript and React.",
+        "Work with legacy systems, integrating the frontend, APIs and PostgreSQL, with a focus on application stability and reliability.",
       ],
     },
   },

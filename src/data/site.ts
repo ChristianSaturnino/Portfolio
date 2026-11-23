@@ -11,6 +11,11 @@ export const site = {
     pt: "Marília, SP · Brasil",
     en: "Marília, Brazil",
   },
+  // kept low-key: one line on the contact page clock card, plus the assistant's knowledge
+  availability: {
+    pt: "Disponível para mudança",
+    en: "Available to relocate",
+  },
   email: "christian.saturnino95@hotmail.com",
   phone: {
     display: "+55 14 99110-2017",

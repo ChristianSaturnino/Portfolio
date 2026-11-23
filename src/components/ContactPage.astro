@@ -90,6 +90,7 @@ const channels: Channel[] = [
       <p class="clock-label"><Icon name="clock" />{t("contact.localTime")}</p>
       <p class="clock-time display" data-clock data-tz={site.timeZone} data-lang={lang === "pt" ? "pt-BR" : "en-US"}>--:--</p>
       <p class="clock-sub">{t("contact.tz")} · UTC−3</p>
+      <p class="clock-sub">{site.availability[lang]}</p>
     </aside>
   </header>
 

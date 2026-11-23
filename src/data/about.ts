@@ -27,12 +27,12 @@ export const about = {
     pt: [
       "Atuo há 3 anos com desenvolvimento de software e sou tecnólogo em Análise e Desenvolvimento de Sistemas pela Universidade de Marília. Ainda na faculdade, ganhei o hackathon da Pedbot. Foi lá que comecei como estagiário e, em 2 anos, virei desenvolvedor pleno.",
       "Meu principal projeto foi a MarIA, agente de vendas com IA que operou nos maiores players do varejo farmacêutico, com mais de 1.000 conversas por dia e 10% de conversão em pedidos pagos. Trabalhei nela de ponta a ponta, dos fluxos em LangGraph aos microsserviços em NestJS e RabbitMQ, e o case foi apresentado no Abrafarma Future Trends 2025.",
-      "Hoje sou full stack pleno na Funcional Health Tech, construindo uma aplicação web de saúde com NestJS e React. Os produtos da página de projetos eu construí sozinho, do banco de dados ao app publicado.",
+      "Hoje sou full stack pleno na Funcional Health Tech, evoluindo uma plataforma de saúde em produção com NestJS e React. Os produtos da página de projetos eu construí sozinho, do banco de dados ao app publicado.",
     ],
     en: [
       "I've been building software for 3 years and I hold an associate degree in Systems Analysis and Development from Universidade de Marília. While still in college, I won Pedbot's hackathon. That's where I started as an intern and, within 2 years, became a mid-level developer.",
       "My main project was MarIA, an AI sales agent that ran at the largest players in pharmaceutical retail, with 1,000+ conversations a day and a 10% paid-order conversion rate. I worked on it end to end, from the LangGraph flows to the NestJS and RabbitMQ microservices, and the case was presented at Abrafarma Future Trends 2025.",
-      "Today I'm a mid-level full stack developer at Funcional Health Tech, building a healthcare web app with NestJS and React. The products on the projects page I built solo, from the database to the shipped app.",
+      "Today I'm a mid-level full stack developer at Funcional Health Tech, evolving a healthcare platform in production with NestJS and React. The products on the projects page I built solo, from the database to the shipped app.",
     ],
   },
   interests: [

@@ -21,6 +21,7 @@ function build(lang: Lang): string {
     `${pt ? "Nome" : "Name"}: ${site.name} (${site.fullName})`,
     `${pt ? "Cargo" : "Role"}: ${site.role[lang]}`,
     `${pt ? "Mora em" : "Based in"}: ${site.location[lang]}`,
+    `${pt ? "Mudança de cidade" : "Relocation"}: ${site.availability[lang]}`,
     `${pt ? "Frase do site" : "Site headline"}: ${site.tagline[lang]}`,
     site.intro[lang],
   );
