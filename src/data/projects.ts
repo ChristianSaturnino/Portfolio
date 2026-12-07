@@ -95,6 +95,7 @@ export const projects: Project[] = [
       pt: "Rodando localmente com o provedor de teste do projeto: ferramentas, fontes e execução são reais, o texto da resposta é simulado.",
       en: "Running locally with the project's test provider: tools, sources and the run are real, the answer text is simulated.",
     },
+    links: [{ label: "GitHub", url: "https://github.com/ChristianSaturnino/chat-tess" }],
     year: "2026",
   },
   {
@@ -356,4 +357,4 @@ export const projects: Project[] = [
 ];
 
 // The four shown on the home page, in this order (picked by Christian).
-export const homeProjectSlugs = ["ai-support-agent", "construction-vision", "call-copilot", "sus-revenue-map"];
+export const homeProjectSlugs = ["ai-support-agent", "construction-vision", "inspectable-chat", "sus-revenue-map"];

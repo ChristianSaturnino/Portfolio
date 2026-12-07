@@ -53,7 +53,7 @@ function build(lang: Lang): string {
   for (const f of flagship.facts) out.push(`- ${f.k[lang]}: ${f.n?.[lang] ?? ""} ${f.v[lang]}`.trim());
   out.push(`- Stack: ${flagship.stack.join(", ")}`);
 
-  h(pt ? "Produtos que ele construiu sozinho, de ponta a ponta (código privado)" : "Products he built solo, end to end (private source)");
+  h(pt ? "Produtos que ele construiu sozinho, de ponta a ponta (código privado, salvo quando há link)" : "Products he built solo, end to end (private source unless a link is given)");
   for (const p of projects) {
     out.push(
       "",
@@ -61,6 +61,7 @@ function build(lang: Lang): string {
       p.summary[lang],
       `${pt ? "Papel dele" : "His role"}: ${p.contribution[lang]}`,
       `Stack: ${p.stack.join(", ")}`,
+      ...(p.links ?? []).map((l) => `${pt ? "Código público" : "Public source"} (${l.label}): ${l.url}`),
     );
   }
 
