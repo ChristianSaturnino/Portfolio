@@ -68,6 +68,36 @@ export const projects: Project[] = [
     year: "2026",
   },
   {
+    slug: "inspectable-chat",
+    title: {
+      pt: "Chat com IA de execução inspecionável",
+      en: "AI chat with inspectable runs",
+    },
+    kicker: { pt: "Chat com LLM · MCP · worker durável", en: "LLM chat · MCP · durable worker" },
+    blurb: {
+      pt: "Cada resposta mostra as fontes, ferramentas, falhas e o custo da execução.",
+      en: "Every answer shows the sources, tools, failures and cost behind it.",
+    },
+    summary: {
+      pt: "Chat em que cada resposta tem uma execução que dá para abrir e conferir: etapas, ferramentas chamadas com argumentos e resultado, fontes citadas, tokens e créditos. A execução roda num worker durável, fora da aba: dá para recarregar a página no meio da resposta e ela continua no mesmo run. Conversa com anexos (imagem e PDF), busca na web, leitura de páginas, tools HTTP cadastradas pelo usuário, servidores MCP e Google Drive e Gmail em modo somente leitura. As respostas só citam fontes realmente obtidas, a memória mostra o resumo exatamente como vai para o modelo e, com dado privado na conversa, o sistema bloqueia destinos novos para evitar vazamento. Tem ainda créditos com reserva antes da chamada, compartilhamento por link revogável e auditoria.",
+      en: "Chat where every answer comes with a run you can open and check: steps, tools called with their arguments and results, cited sources, tokens and credits. The run lives in a durable worker, not in the tab: you can reload the page mid-answer and it carries on in the same run. Conversations support attachments (images and PDF), web search, page reading, user-registered HTTP tools, MCP servers and read-only Google Drive and Gmail. Answers only cite sources that were actually fetched, the memory panel shows the summary exactly as it is sent to the model, and with private data in the conversation the system blocks new destinations to prevent leaks. It also has credits reserved before each call, revocable share links and an audit log.",
+    },
+    contribution: {
+      pt: "Solo, ponta a ponta: arquitetura com web e worker separados, fila no Postgres com lease e fencing, streaming por SSE, adapter da OpenAI, cliente MCP, conectores Google, política contra exfiltração e SSRF, compactação de contexto, controle de créditos e testes com Vitest em Postgres real e Playwright.",
+      en: "Solo, end to end: architecture with separate web and worker processes, a Postgres-backed queue with leases and fencing, SSE streaming, the OpenAI adapter, MCP client, Google connectors, exfiltration and SSRF policy, context compaction, credit accounting and tests with Vitest on real Postgres and Playwright.",
+    },
+    stack: ["TypeScript", "Next.js", "React", "PostgreSQL", "Drizzle", "pg-boss", "OpenAI", "MCP", "Google APIs", "SSE", "Zod", "Tailwind CSS", "Vitest", "Playwright", "Docker"],
+    shots: [
+      shot("chatess-1.webp", "desktop", "Painel de execução: linha do tempo, ferramentas chamadas, tokens e créditos de uma resposta", "Run panel: timeline, tools called, tokens and credits behind one answer"),
+      shot("chatess-2.webp", "desktop", "Tela inicial do chat, com ferramentas, conectores e saldo de créditos", "Chat home screen, with tools, connectors and credit balance"),
+    ],
+    previewNote: {
+      pt: "Rodando localmente com o provedor de teste do projeto: ferramentas, fontes e execução são reais, o texto da resposta é simulado.",
+      en: "Running locally with the project's test provider: tools, sources and the run are real, the answer text is simulated.",
+    },
+    year: "2026",
+  },
+  {
     slug: "construction-vision",
     title: {
       pt: "Monitoramento visual de obras com IA",
